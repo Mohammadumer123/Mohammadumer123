@@ -140,4 +140,8 @@ I'm open to discussing React Native engineering opportunities, interesting proje
 
 ---
 
-\<p align="center">   \<i>Building reliable mobile experiences, one commit at a time.\</i> \</p>
+---
+
+<p align="center">
+  <i>Building reliable mobile experiences, one commit at a time.</i>
+</p>
